@@ -1,0 +1,24 @@
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #4361ee, #3a0ca3);
+  padding: 2rem;
+}
+
+.login-container {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  padding: 3rem;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.login-container h1 {
+  color: #4361ee;
+  margin-bottom: 2rem;
+  font-size: 2.2rem;
+}

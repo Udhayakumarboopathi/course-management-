@@ -1,0 +1,35 @@
+# .gitignore for both demo (Node.js backend) and frontend (React/Vue/Angular)
+
+/.vscode
+# Node.js (demo)
+demo/node_modules/
+demo/.env
+demo/.env.local
+demo/.env.development.local
+demo/.env.test.local
+demo/.env.production.local
+demo/dist/
+demo/build/
+demo/coverage/
+demo/npm-debug.log*
+demo/yarn-debug.log*
+demo/yarn-error.log*
+demo/.DS_Store
+
+# Frontend (React/Vue/Angular)
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/build/
+frontend/dist/
+frontend/coverage/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.DS_Store
+
+# OS generated files
+Thumbs.db

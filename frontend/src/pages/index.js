@@ -1,0 +1,9 @@
+export { default as Dashboard } from './Dashboard/Dashboard';
+export { default as Courses } from './Courses/Courses';
+export { default as Users } from './Users/Users';
+export { default as Trainers } from './Trainers/Trainers';
+export { default as Enrollments } from './Enrollments/Enrollments';
+export { default as Assessments } from './Assessments/Assessments';
+export { default as Schedules } from './Schedules/Schedules';
+export { default as Login } from './Login/Login';
+export { default as NotFound } from './NotFound/NotFound';
